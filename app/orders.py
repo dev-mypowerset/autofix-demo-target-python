@@ -2,8 +2,8 @@
 
 
 def get_discount(order: dict) -> str:
-    # Bug: order["coupon"] può essere None → AttributeError su .upper()
-    return order["coupon"].upper()
+    coupon = order.get("coupon")
+    return coupon.upper()
 
 
 def calculate_total(items: list[dict]) -> float:
