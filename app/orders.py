@@ -2,7 +2,7 @@
 
 
 def get_discount(order: dict) -> str:
-    coupon = order.get("coupon")
+    coupon = order.get("coupon") or ""
     return coupon.upper()
 
 
